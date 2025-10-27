@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:anaju-martins/nlp-frontend.git
+[submodule "service"]
+	path = service
+	url = git@github.com:anaju-martins/nlpService.git
+[submodule "backend"]
+	path = backend
+	url = git@github.com:anaju-martins/nlpBackEnd.git
